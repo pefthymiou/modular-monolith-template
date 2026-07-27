@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/AppHost/">
+    <Project Path="src/AppHost/ModularMonolith.AppHost/ModularMonolith.AppHost.csproj" />
+    <Project Path="src/AppHost/ModularMonolith.ServiceDefaults/ModularMonolith.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/BuildingBlocks.Domain/BuildingBlocks.Domain.csproj" />
+    <Project Path="src/BuildingBlocks/BuildingBlocks.Infrastructure/BuildingBlocks.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/ModularMonolith.Api/ModularMonolith.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Catalog/">
+    <Project Path="src/Modules/Catalog/Modules.Catalog.Contracts/Modules.Catalog.Contracts.csproj" />
+    <Project Path="src/Modules/Catalog/Modules.Catalog/Modules.Catalog.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Ordering/">
+    <Project Path="src/Modules/Ordering/Modules.Ordering.Contracts/Modules.Ordering.Contracts.csproj" />
+    <Project Path="src/Modules/Ordering/Modules.Ordering/Modules.Ordering.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ModularMonolith.Api.IntegrationTests/ModularMonolith.Api.IntegrationTests.csproj" />
+    <Project Path="tests/ModularMonolith.ArchitectureTests/ModularMonolith.ArchitectureTests.csproj" />
+    <Project Path="tests/Modules.Catalog.Tests/Modules.Catalog.Tests.csproj" />
+    <Project Path="tests/Modules.Ordering.Tests/Modules.Ordering.Tests.csproj" />
+  </Folder>
+</Solution>
